@@ -314,7 +314,7 @@ function pepperman_nearestspot()
 		{
 			do
 			{
-				targetspot = instance_nearest_random(464, 3);
+				targetspot = instance_nearest_random(obj_pepper_groundpoundspot, 3);
 			}
 			until (targetspot != oldtargetspot && targetspot != undefined);
 		}
