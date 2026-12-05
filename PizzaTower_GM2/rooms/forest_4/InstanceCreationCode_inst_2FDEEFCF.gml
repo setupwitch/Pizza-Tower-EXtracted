@@ -12,7 +12,7 @@ if (!global.pizzadelivery && global.pizzasdelivered < 5 && global.panic == false
 				[cutscene_set_sprite, obj_gustavo, spr_gustavo_showpizza, 0.35, -1],
 				[cutscene_wait, 10],
 				[cutscene_move_player, obj_player1, obj_gustavo.x - 48, 6, 16],
-				[cutscene_set_sprite, obj_player1, 3213, 0.35, 1],
+				[cutscene_set_sprite, obj_player1, spr_player_gnomepizza, 0.35, 1],
 				[cutscene_set_sprite, obj_gustavo, spr_gustavo_givepizza, 0.35, -1],
 				[cutscene_gustavo_end]
 			];
