@@ -1,5 +1,5 @@
 text = "";
 textcolor = c_white;
-font = font2;
+font = font1;
 xorigin = 1;
 yorigin = 1;
